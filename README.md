@@ -64,7 +64,7 @@ Os prints abaixo demonstram o desenvolvimento do script, sua execução e a vali
 
 ### 4. Validação de caracteres e duplicidades
 
-![Validação dos logins](prints/validacao-logins.png)
+![Validação dos logins](prints/validaçao-logins.png)
 
 ## O que aprendi
 
